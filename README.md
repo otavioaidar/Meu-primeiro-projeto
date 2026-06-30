@@ -1,2 +1,2 @@
 # Meu-primeiro-projeto
-Meu primeiro repositorio
+Meu primeiro repositorio da mentoria
